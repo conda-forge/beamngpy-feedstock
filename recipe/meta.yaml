@@ -1,5 +1,5 @@
 {% set name = "beamngpy" %}
-{% set version = "1.37" %}
+{% set version = "1.38" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/beamngpy-{{ version }}.tar.gz
-  sha256: 3d5364969509077dd0118597ce3b978ddb7a0dbcdbca7816cd535345123ca0e5
+  sha256: 3523a4aa5afe338bf9df8509346ace1a98354e738d25fa594cda5fc750641bc2
 
 build:
   noarch: python
